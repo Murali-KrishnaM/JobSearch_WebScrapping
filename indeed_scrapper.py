@@ -9,7 +9,7 @@ import time
 #ACTOR_ID = "my ID"
 
 if True:
-    APIFY_TOKEN = "apify_api_n795e7aQ0sxOu4dBGvIfVIj5NKJsu93HoRmn"
+    APIFY_TOKEN = "**********************"
     ACTOR_ID = "hMvNSpz3JnHgl5jkh"
 
 
@@ -89,3 +89,4 @@ for job in data:
 df = pd.DataFrame(cleaned)
 df.to_excel(f"{job_title}_cleaned_jobs.xlsx", index=False)
 print(f"\n💾 Saved cleaned jobs to {job_title}_cleaned_jobs.xlsx")
+
